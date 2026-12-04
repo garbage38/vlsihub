@@ -1,0 +1,6 @@
+{
+  "name": "VLSI HUB",
+  "description": "Explore the world of VLSI design: learn digital electronics, CMOS VLSI, Verilog HDL, static timing analysis, TCL scripting, and RISC-V computer architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
